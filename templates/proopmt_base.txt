@@ -1,0 +1,3 @@
+Gunakan dokumen berikut untuk menghasilkan laporan performa Oracle Database
+yang komprehensif, terstruktur, dan mudah dibaca. Fokus pada CPU, AAS, wait
+events, I/O, RAC, SQL signifikan, dan pola anomali.

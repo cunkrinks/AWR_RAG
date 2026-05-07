@@ -1,0 +1,2 @@
+# Contoh laporan RAG (placeholder)
+# File ini akan berisi output laporan dari pipeline RAG.
